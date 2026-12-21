@@ -14,4 +14,4 @@ Based in Seoul, South Korea.
 ![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/blake-lange-247783290/) · [Portfolio](https://www.blakelangedev.com)
+[LinkedIn](https://www.linkedin.com/in/blake-lange-247783290/) 
